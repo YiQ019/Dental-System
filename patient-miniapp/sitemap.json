@@ -1,0 +1,1 @@
+{ "desc": "ADC dental mini program prototype", "rules": [{ "action": "allow", "page": "*" }] }

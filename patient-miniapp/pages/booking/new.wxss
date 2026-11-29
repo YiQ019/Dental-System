@@ -1,0 +1,1 @@
+.slots{display:grid;grid-template-columns:repeat(2,1fr);gap:14rpx;margin-top:20rpx}.slot{border:1rpx solid #deebe7;border-radius:14rpx;padding:20rpx;display:flex;flex-direction:column;gap:8rpx;font-size:26rpx}.slot.selected{background:#e6f5f0;border-color:#17857b;color:#127970}.slot .muted{font-size:20rpx}

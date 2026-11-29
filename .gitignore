@@ -1,0 +1,7 @@
+node_modules/
+*.sqlite
+*.sqlite-*
+*.db
+*.log
+patient-miniapp/project.private.config.json
+patient-miniapp/_template_backup/

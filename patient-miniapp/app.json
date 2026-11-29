@@ -1,0 +1,8 @@
+{
+  "pages": ["pages/home/home", "pages/booking/new", "pages/appointments/list", "pages/patient/profile", "pages/login/login"],
+  "window": { "navigationBarTitleText": "Andrew's Dental", "navigationBarBackgroundColor": "#ffffff", "navigationBarTextStyle": "black", "backgroundColor": "#f4f7f5" },
+  "tabBar": { "color": "#78847f", "selectedColor": "#147d67", "backgroundColor": "#ffffff", "list": [ { "pagePath": "pages/home/home", "text": "首页" }, { "pagePath": "pages/booking/new", "text": "预约" }, { "pagePath": "pages/appointments/list", "text": "我的预约" }, { "pagePath": "pages/patient/profile", "text": "我的" } ] },
+  "style": "v2",
+  "lazyCodeLoading": "requiredComponents",
+  "sitemapLocation": "sitemap.json"
+}

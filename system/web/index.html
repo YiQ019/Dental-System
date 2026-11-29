@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ADC 牙科连锁运营平台</title><link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="/"><span class="brand-mark">A</span><span><strong>ADC</strong><small>牙科运营平台</small></span></a>
+      <div class="nav-label">运营工作台</div>
+      <nav id="navigation">
+        <button class="nav-item active" data-view="overview"><span>◫</span>总览</button>
+        <button class="nav-item" data-view="appointments"><span>▦</span>预约与就诊</button>
+        <button class="nav-item" data-view="patients"><span>♙</span>患者档案</button>
+        <button class="nav-item" data-view="clinics"><span>⌂</span>诊所管理</button>
+        <button class="nav-item" data-view="dentists"><span>✚</span>牙医与资质</button>
+        <button class="nav-item" data-view="treatments"><span>☷</span>治疗项目</button>
+        <button class="nav-item" data-view="performance"><span>▤</span>季度绩效</button>
+      </nav>
+      <div class="sidebar-bottom"><span class="status-dot"></span>数据服务已连接</div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><div><div class="eyebrow">ANDREW'S DENTAL CHAIN</div><div class="page-heading" id="page-heading">运营总览</div></div><div class="top-actions"><a class="patient-link" href="/patient.html" target="_blank">↗ 患者预约端</a><div class="user-avatar">管</div><span>总部管理员</span></div></header>
+      <section class="content" id="content"></section>
+    </main>
+  </div>
+  <dialog id="modal"><form method="dialog" class="modal-form"><div class="modal-head"><strong id="modal-title">编辑记录</strong><button class="icon-button" value="cancel" aria-label="关闭">×</button></div><div id="modal-body"></div><div class="modal-actions"><button class="button secondary" value="cancel">取消</button><button class="button primary" id="modal-submit" value="default">保存</button></div></form></dialog>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

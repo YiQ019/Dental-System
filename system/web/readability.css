@@ -1,0 +1,27 @@
+/* 适度提高阅读字号，保留原有布局与视觉层级。 */
+.brand,.brand-large{font-size:18px}
+.brand small,.brand-large small,.workspace-tag,.nav-section,.eyebrow{font-size:11px}
+.workspace-tag span,.support-card p,.logout,.top-right,.role-pill,.nav-count{font-size:12px}
+.nav-item{font-size:14px}
+.breadcrumb,.page-intro p,.metric-top,.btn,.field-control,.cell-primary,td,.kv{font-size:13px}
+.page-intro h1{font-size:27px}
+.card-head h2{font-size:15px}
+.card-head p,.metric small,.cell-secondary,.link-btn,.note,.status{font-size:12px}
+th{font-size:11px}
+.login-kicker,.login-card label{font-size:14px}
+.login-card p,.login-demo,.art-footer,.art-label{font-size:13px}
+.login-card input,.login-card .btn{font-size:14px}
+.login-art p{font-size:15px}
+.form-field,.form-field input,.form-field select,.form-field textarea{font-size:13px}
+.cal-title-row p,.cal-filter-row label,.cal-range,.cal-day-head,.cal-card-top,.report-doctor-label,.report-status-legend{font-size:13px}
+.cal-day-head small,.cal-time-label,.cal-card-bottom,.cal-legend,.report-key,.report-month small{font-size:11px}
+.report-month,.report-month strong{font-size:13px}
+@media(max-width:700px){.page-intro h1{font-size:23px}.login-art h1{font-size:27px}}
+
+/* 桌面端让菜单与主内容各自滚动，长报表不锁住左侧导航。 */
+@media(min-width:701px){
+  .shell{height:100vh;min-height:0;overflow:hidden}
+  .sidebar{position:relative;height:100%;min-height:0;overflow-y:auto;overscroll-behavior:contain}
+  .main{height:100%;min-height:0;overflow-y:auto;overscroll-behavior:contain}
+  .topbar{position:sticky;top:0}
+}

@@ -1,0 +1,9 @@
+const { request } = require('../../utils/api');
+Page({
+  data: { items: [], clinics: [], dentists: [], treatments: [] },
+  async onShow() { const patient=getApp().globalData.patient||wx.getStorageSync('patient');if(!patient){this.setData({items:[],needsPhone:true});return;} try { const [all,clinics,dentists,treatments]=await Promise.all([request('/appointments'),request('/clinics'),request('/dentists'),request('/treatments')]);const labels={confirmed:'已预约','checked-in':'已签到',completed:'已完成',cancelled:'已取消',rescheduled:'已改期','no-show':'未到诊'};const items=all.filter(a=>a.patientId===patient.id).sort((a,b)=>(b.date+b.time).localeCompare(a.date+a.time)).map(a=>({...a,statusText:labels[a.status]||a.status,clinicName:clinics.find(c=>c.id===a.clinicId)?.name||a.clinicId,dentistName:dentists.find(d=>d.id===a.dentistId)?.name||a.dentistId,treatmentNames:(a.requestedTreatments||[]).map(id=>treatments.find(t=>t.id===id)?.name||id).join('、')}));this.setData({clinics,dentists,treatments,needsPhone:false,items}); } catch(e){wx.showToast({title:e.message,icon:'none'});} },
+  phoneInput(e){this.setData({phone:e.detail.value});},
+  async lookup(){try{const patients=await request('/patients');const p=patients.find(x=>x.phone===this.data.phone);if(!p)return wx.showToast({title:'未找到患者档案',icon:'none'});getApp().globalData.patient=p;wx.setStorageSync('patient',p);this.onShow();}catch(e){wx.showToast({title:e.message,icon:'none'});}},
+  async cancel(e){const id=e.currentTarget.dataset.id;wx.showModal({title:'取消预约',content:'确认取消该预约？',success:async r=>{if(!r.confirm)return;try{await request(`/appointments/${id}`,'PATCH',{status:'cancelled'});wx.showToast({title:'已取消'});this.onShow();}catch(err){wx.showToast({title:err.message,icon:'none'});}}});},
+  goBooking(){wx.switchTab({url:'/pages/booking/booking'});}
+});

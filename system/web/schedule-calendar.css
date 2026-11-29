@@ -1,0 +1,39 @@
+.schedule-calendar{margin-top:24px;overflow:hidden}
+.cal-title-row{display:flex;justify-content:space-between;gap:20px;align-items:center;padding:24px 26px 12px}
+.cal-eyebrow{font-size:11px;font-weight:800;letter-spacing:.16em;color:#1c9b8c;margin-bottom:5px}
+.cal-title-row h2{font-size:20px;line-height:1.4;margin:0;color:#183e41}
+.cal-title-row p{margin:6px 0 0;color:#74838b;font-size:13px}
+.cal-nav{display:flex;gap:7px;flex-shrink:0}
+.cal-nav button{height:35px;min-width:35px;border:1px solid #dce6e8;border-radius:9px;background:#fff;color:#31565a;font-size:20px;cursor:pointer}
+.cal-nav button:nth-child(2){font-size:13px;padding:0 13px;font-weight:700}
+.cal-nav button:hover{background:#eef8f6;border-color:#a9d5cf}
+.cal-filter-row{display:flex;gap:13px;align-items:end;flex-wrap:wrap;padding:0 26px 17px}
+.cal-filter-row label{display:flex;gap:7px;align-items:center;color:#697d82;font-size:13px}
+.cal-filter-row select{min-width:130px;max-width:200px;height:36px}
+.cal-range{margin-left:auto;color:#24494e;font-size:15px;white-space:nowrap;padding-bottom:8px}
+.cal-scroll{max-height:625px;overflow:auto;border-top:1px solid #e1e9eb}
+.cal-grid-head,.cal-grid-body{display:grid;grid-template-columns:76px repeat(7,minmax(155px,1fr));min-width:1161px}
+.cal-grid-head{position:sticky;top:0;z-index:3;background:#f9fbfb;border-bottom:1px solid #dce7e9}
+.cal-corner,.cal-day-head{min-height:62px;border-right:1px solid #e5eced;box-sizing:border-box}
+.cal-corner{display:flex;align-items:center;justify-content:center;color:#8b9ba0;font-size:12px}
+.cal-day-head{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#60757a;font-size:12px}
+.cal-day-head strong{font-size:15px;color:#263f45}.cal-day-head small{font-size:11px;color:#93a2a6}
+.cal-day-head.is-today{background:#dff4f2}.cal-day-head.is-today strong{color:#087d75}
+.cal-time-rail{position:relative;background:#fff;border-right:1px solid #dce7e9;box-sizing:border-box}
+.cal-time-label{position:absolute;right:9px;transform:translateY(-50%);font-size:11px;color:#8a9a9f;font-weight:600}
+.cal-time-label:first-child{transform:translateY(4px)}
+.cal-day{position:relative;box-sizing:border-box;border-right:1px solid #e1e8ea;background:repeating-linear-gradient(to bottom,transparent 0,transparent 53px,#e7eeef 53px,#e7eeef 54px),#fff}
+.cal-day.is-weekend{background:repeating-linear-gradient(135deg,#f3f6f7 0,#f3f6f7 8px,#eaf0f2 8px,#eaf0f2 14px)}
+.cal-day.is-today{background:repeating-linear-gradient(to bottom,transparent 0,transparent 53px,#dceae9 53px,#dceae9 54px),#f2fbfa}
+.cal-shift{position:absolute;left:3px;right:3px;background:rgba(75,176,157,.09);border-left:3px solid rgba(40,162,142,.48);border-radius:4px;pointer-events:none}
+.cal-appointment{position:absolute;z-index:1;height:50px;overflow:hidden;text-align:left;border:1px solid #83ccc1;border-left:4px solid #18a68f;border-radius:7px;padding:5px 6px;background:#d9f3ec;color:#174c49;box-shadow:0 2px 5px #183e411a;cursor:pointer;font:inherit}
+.cal-appointment:hover{z-index:2;filter:brightness(.97);box-shadow:0 4px 12px #183e4133}
+.cal-appointment.status-pending{background:#fff1d8;border-color:#e9b95c;border-left-color:#e6a232;color:#754e12}
+.cal-appointment.status-checked-in{background:#e0efff;border-color:#8cb9ea;border-left-color:#4f8edb;color:#28517b}
+.cal-appointment.status-completed{background:#e9eef0;border-color:#bdcbd0;border-left-color:#80969d;color:#42595e}
+.cal-appointment.status-no-show{background:#fde8e5;border-color:#e8aea4;border-left-color:#d97265;color:#7e3c34}
+.cal-card-top{display:flex;align-items:center;justify-content:space-between;gap:3px;font-size:12px;line-height:17px;white-space:nowrap}.cal-card-top b{overflow:hidden;text-overflow:ellipsis}.cal-card-top em{font-size:10px;font-style:normal;flex-shrink:0}
+.cal-card-bottom{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:10px;opacity:.78;margin-top:2px}
+.cal-legend{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:13px 26px;color:#7a8d91;font-size:11px;border-top:1px solid #e8eff0}
+.cal-legend span{display:inline-flex;align-items:center;gap:5px}.cal-dot{width:9px;height:9px;border-radius:3px;background:#d9f3ec;border:1px solid #18a68f}.cal-dot.shift{background:#e4f5f0}.cal-dot.pending{background:#fff1d8;border-color:#e6a232}.cal-dot.checked-in{background:#e0efff;border-color:#4f8edb}.cal-dot.completed{background:#e9eef0;border-color:#80969d}
+@media(max-width:760px){.cal-title-row{padding:18px 16px 12px;align-items:flex-start}.cal-title-row h2{font-size:17px}.cal-title-row p{font-size:12px}.cal-filter-row{padding:0 16px 14px}.cal-range{width:100%;margin-left:0}.cal-legend{padding:12px 16px}}

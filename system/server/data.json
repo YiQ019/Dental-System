@@ -1,0 +1,239 @@
+{
+  "clinics": [
+    {
+      "id": "C01",
+      "name": "天河诊所",
+      "address": "广州市天河区体育西路 88 号",
+      "manager": "林主任",
+      "phone": "020-88880001",
+      "area": 320
+    },
+    {
+      "id": "C02",
+      "name": "越秀诊所",
+      "address": "广州市越秀区中山一路 18 号",
+      "manager": "周主任",
+      "phone": "020-88880002",
+      "area": 260
+    },
+    {
+      "id": "C03",
+      "name": "海珠诊所",
+      "address": "广州市海珠区江南大道 55 号",
+      "manager": "陈主任",
+      "phone": "020-88880003",
+      "area": 280
+    }
+  ],
+  "dentists": [
+    {
+      "id": "D001",
+      "name": "李明",
+      "phone": "13800001001",
+      "email": "liming@adc.cn",
+      "qualifications": [
+        "口腔修复",
+        "口腔放射"
+      ],
+      "clinics": [
+        "C01",
+        "C02"
+      ],
+      "active": true
+    },
+    {
+      "id": "D002",
+      "name": "王敏",
+      "phone": "13800001002",
+      "email": "wangmin@adc.cn",
+      "qualifications": [
+        "牙周病学",
+        "儿童牙科"
+      ],
+      "clinics": [
+        "C01",
+        "C03"
+      ],
+      "active": true
+    },
+    {
+      "id": "D003",
+      "name": "赵凯",
+      "phone": "13800001003",
+      "email": "zhaokai@adc.cn",
+      "qualifications": [
+        "牙髓病学",
+        "口腔修复"
+      ],
+      "clinics": [
+        "C02",
+        "C03"
+      ],
+      "active": true
+    }
+  ],
+  "treatments": [
+    {
+      "id": "T01",
+      "name": "口腔检查",
+      "unitPrice": 80,
+      "qualification": ""
+    },
+    {
+      "id": "T02",
+      "name": "洗牙",
+      "unitPrice": 280,
+      "qualification": "牙周病学"
+    },
+    {
+      "id": "T03",
+      "name": "X 光检查",
+      "unitPrice": 160,
+      "qualification": "口腔放射"
+    },
+    {
+      "id": "T04",
+      "name": "树脂补牙",
+      "unitPrice": 450,
+      "qualification": "牙髓病学"
+    },
+    {
+      "id": "T05",
+      "name": "牙冠修复",
+      "unitPrice": 1800,
+      "qualification": "口腔修复"
+    },
+    {
+      "id": "T06",
+      "name": "儿童涂氟",
+      "unitPrice": 220,
+      "qualification": "儿童牙科"
+    }
+  ],
+  "patients": [
+    {
+      "id": "P1001",
+      "name": "陈女士",
+      "birthDate": "1992-08-14",
+      "phone": "13800002001",
+      "email": "chen@example.cn",
+      "address": "广州市天河区",
+      "emergencyName": "陈先生",
+      "emergencyPhone": "13800002002",
+      "allergies": [
+        "乳胶"
+      ],
+      "createdAt": "2026-11-18"
+    },
+    {
+      "id": "P1002",
+      "name": "林先生",
+      "birthDate": "1985-03-09",
+      "phone": "13800002003",
+      "email": "",
+      "address": "广州市越秀区",
+      "emergencyName": "林女士",
+      "emergencyPhone": "13800002004",
+      "allergies": [],
+      "createdAt": "2026-11-20"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "A20261122001",
+      "patientId": "P1001",
+      "clinicId": "C01",
+      "dentistId": "D001",
+      "date": "2026-11-22",
+      "time": "10:00",
+      "requestedTreatments": [
+        "T02"
+      ],
+      "note": "对乳胶过敏，请使用替代材料",
+      "status": "confirmed",
+      "attended": false,
+      "source": "小程序",
+      "createdAt": "2026-11-21T09:10:00Z"
+    },
+    {
+      "id": "A20261122002",
+      "patientId": "P1002",
+      "clinicId": "C02",
+      "dentistId": "D003",
+      "date": "2026-11-22",
+      "time": "11:30",
+      "requestedTreatments": [
+        "T01",
+        "T03"
+      ],
+      "note": "",
+      "status": "checked-in",
+      "attended": false,
+      "source": "电话",
+      "createdAt": "2026-11-20T06:12:00Z"
+    },
+    {
+      "id": "A20261123001",
+      "patientId": "P1001",
+      "clinicId": "C03",
+      "dentistId": "D002",
+      "date": "2026-11-23",
+      "time": "14:00",
+      "requestedTreatments": [
+        "T06"
+      ],
+      "note": "",
+      "status": "confirmed",
+      "attended": false,
+      "source": "小程序",
+      "createdAt": "2026-11-21T10:42:00Z"
+    },
+    {
+      "id": "A20261121001",
+      "patientId": "P1002",
+      "clinicId": "C01",
+      "dentistId": "D001",
+      "date": "2026-11-21",
+      "time": "09:30",
+      "requestedTreatments": [
+        "T05"
+      ],
+      "note": "",
+      "status": "completed",
+      "attended": true,
+      "source": "电话",
+      "createdAt": "2026-11-18T02:30:00Z",
+      "actualTreatments": [
+        {
+          "treatmentId": "T05",
+          "units": 1,
+          "unitPrice": 1800
+        }
+      ]
+    }
+  ],
+  "invoices": [],
+  "quarterlyCosts": [
+    {
+      "id": "Q001",
+      "dentistId": "D001",
+      "quarter": "2026-Q3",
+      "supplyCost": 12000,
+      "operatingExpense": 24000
+    },
+    {
+      "id": "Q002",
+      "dentistId": "D002",
+      "quarter": "2026-Q3",
+      "supplyCost": 9500,
+      "operatingExpense": 22000
+    },
+    {
+      "id": "Q003",
+      "dentistId": "D003",
+      "quarter": "2026-Q3",
+      "supplyCost": 13200,
+      "operatingExpense": 25000
+    }
+  ]
+}

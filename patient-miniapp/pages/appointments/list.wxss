@@ -1,0 +1,1 @@
+.appointment-time{font-size:34rpx;font-weight:700;margin:6rpx 0 24rpx;color:#1e6f67}.detail{display:flex;justify-content:space-between;color:#9aacaa;font-size:23rpx;margin:14rpx 0}.detail text{color:#3b5d58}.reason{color:#b97665;background:#fff6f2;padding:14rpx;border-radius:10rpx;font-size:22rpx}.cancel{margin-top:25rpx;background:#fff1ef;color:#bc6964;font-size:24rpx}
